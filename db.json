@@ -1,0 +1,35 @@
+{
+  "users": [
+    {
+      "name": "mr. Anil sharma",
+      "age": "35",
+      "email": "mr.anil@test.com",
+      "id": "oDRroERZ7no"
+    },
+    {
+      "name": "Mr. sanajy",
+      "age": "58",
+      "email": "sanjay@test.com",
+      "id": "3UXimbSOxVk"
+    },
+    {
+      "name": "Mrs. seema",
+      "age": 52,
+      "email": "seema@test.com",
+      "id": "k3C-_4eWmcw"
+    },
+    {
+      "name": "sidhu",
+      "email": "sidhu@test.com",
+      "age": "29",
+      "id": "1P7ttpu-Dlw"
+    },
+    {
+      "name": "vansh",
+      "email": "vansh@test.com",
+      "age": "21",
+      "id": "5VrrpoFrH4I"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
